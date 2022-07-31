@@ -1,5 +1,3 @@
-# The completion "modes"
-
 `hippie` has two potential modes that you can be in. You choose the mode by setting an option called - `hippie.mode`.
 
 * `hippie.mode = "insert"` (the default). When you use this mode, the matching token/completion will simply be inserted into the source document.
