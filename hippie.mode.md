@@ -12,4 +12,4 @@
   />
 </p>
 
-There are pros and cons to each mode. With select mode, you get to see where the word appears in the document and hence get to situate yourself as you cycle through the candidate completions. You can also match to multigram tokens in string literals. However, D=due to implementation details, you can only match to unigram tokens in insert mode. You also don't get to see where the candidate word appears in your document. The major limitation of select mode is that, once you've arrived at your desired completion, you have to press an additional key to deselect the word.
+There are pros and cons to each mode. With select mode, you get to see where the word appears in the document and hence get to situate yourself as you cycle through the candidate completions. You can also match to multigram tokens in string literals. However, Due to implementation details, you can only match to unigram tokens in insert mode. You also don't get to see where the candidate word appears in your document. The major limitation of select mode is that, once you've arrived at your desired completion, you have to press an additional key to deselect the word.
